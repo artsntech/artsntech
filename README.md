@@ -4,7 +4,7 @@ Software Engineer focused on **security-first AI infrastructure**, **distributed
 
 #### 🚀 Featured Projects
 
-- **[ChronoBunker Core](https://github.com/artsntech/chronobunker-core)** - Open-source, zero-trust AgentOps platform built in **Go**, **React**, and **PostgreSQL**. Features multi-tenant Row-Level Security (RLS), Ed25519 capability tokens with browser device binding, 3-phase idempotency, and an immutable SHA-256 audit chain.
+- **[ChronoBunker](https://github.com/artsntech/chronobunker-core)** *(Open-Source Core + Private Enterprise Edition)* - Zero-trust AgentOps platform built in **Go**, **React**, and **PostgreSQL**. The open-source Core enforces multi-tenant Row-Level Security (RLS), Ed25519 capability tokens with browser device binding, 3-phase idempotency, and an immutable SHA-256 audit chain; extended in the private Enterprise edition with a stateless OpenAI/MCP edge gateway, `<1ms` Redis revocation, deterministic PII masking, and **EU AI Act** compliance reporting.
 - **[PymDrop](https://github.com/artsntech/pymdrop)** - Manifest V3 browser extension (**TypeScript / React**) paired with a **Go** proxy server. Intercepts and transcodes images to WebP in real-time (reducing page weight by 80–90%) while blocking trackers.
 
 #### 🌍 Open Source Contributions
